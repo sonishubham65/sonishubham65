@@ -86,11 +86,11 @@ These are the repositories currently visible on my GitHub profile. The descripti
 
 <div align="center">
   <img height="165"
-    src="https://github-readme-stats.vercel.app/api?username=sonishubham65&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&include_all_commits=true"
+    src="https://github-readme-stats.vercel.app/api?username=sonishubham65&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true"
     alt="GitHub statistics" />
 
   <img height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonishubham65&layout=compact&hide_border=true&langs_count=6"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonishubham65&amp;layout=compact&amp;hide_border=true&amp;langs_count=6"
     alt="Most used languages" />
 </div>
 
