@@ -85,13 +85,8 @@ These are the repositories currently visible on my GitHub profile. The descripti
 ## GitHub activity
 
 <div align="center">
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api?username=sonishubham65&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true"
-    alt="GitHub statistics" />
-
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonishubham65&amp;layout=compact&amp;hide_border=true&amp;langs_count=6"
-    alt="Most used languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub statistics" />
+  <img height="165" src="./profile/top-langs.svg" alt="Most used languages" />
 </div>
 
 ---
